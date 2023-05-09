@@ -42,4 +42,4 @@ store = {
       optionalOrderedList: [],
     },
   };
-```js
+```
